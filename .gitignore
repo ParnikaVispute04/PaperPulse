@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+client/node_modules/
+
+# environment
+.env
+
+# logs
+*.log
+npm-debug.log*
+
+# build
+dist/
+client/dist/
+
+# OS
+.DS_Store
+
+# dataset
+arxivData.json
+*.csv

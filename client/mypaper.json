@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Exploring the Impact of 5G on Internet of Things",
+    "slug": "exploring-the-impact-of-5g-on-internet-of-things",
+    "authors": ["Parnika Vispute", "Aakash Sharma", "Ravi Patel"],
+    "abstract": "This paper explores how the advent of 5G technology enhances the performance and scalability of IoT devices in various industries.",
+    "document": "5g_iot_impact.pdf",
+    "submissionInfo": {
+      "date": "2024-09-20",
+      "status": "Under Review"
+    }
+  },
+  {
+    "title": "Artificial Intelligence for Precision Medicine: A Review",
+    "slug": "artificial-intelligence-for-precision-medicine-a-review",
+    "authors": ["Parnika Vispute", "Rohit Mehta", "Sushmita Gupta"],
+    "abstract": "A comprehensive review of how artificial intelligence is transforming the field of precision medicine, focusing on its applications and future potential.",
+    "document": "ai_precision_medicine.pdf",
+    "submissionInfo": {
+      "date": "2024-08-30",
+      "status": "Accepted"
+    }
+  },
+  {
+    "title": "Blockchain in Healthcare: Revolutionizing Patient Data Security",
+    "slug": "blockchain-in-healthcare-revolutionizing-patient-data-security",
+    "authors": ["Parnika Vispute", "Amrita Singh", "Neha Agarwal"],
+    "abstract": "Examines the role of blockchain technology in ensuring secure and transparent management of patient data in healthcare systems.",
+    "document": "blockchain_healthcare_security.pdf",
+    "submissionInfo": {
+      "date": "2024-09-05",
+      "status": "Published"
+    }
+  },
+  {
+    "title": "Sustainable Urban Development: Green Technologies and Smart Cities",
+    "slug": "sustainable-urban-development-green-technologies-and-smart-cities",
+    "authors": ["Parnika Vispute", "Amit Singh", "Vikas Sharma"],
+    "abstract": "This paper discusses green technologies and their application in creating sustainable urban environments, with a focus on smart cities.",
+    "document": "sustainable_urban_development.pdf",
+    "submissionInfo": {
+      "date": "2024-07-15",
+      "status": "Under Review"
+    }
+  },
+  {
+    "title": "Quantum Computing and its Applications in Cryptography",
+    "slug": "quantum-computing-and-its-applications-in-cryptography",
+    "authors": ["Parnika Vispute", "Ashwin Kumar", "Ravi Kumar"],
+    "abstract": "Explores the fundamentals of quantum computing and its potential applications in revolutionizing modern cryptography techniques.",
+    "document": "quantum_computing_cryptography.pdf",
+    "submissionInfo": {
+      "date": "2024-06-28",
+      "status": "Published"
+    }
+  }
+]

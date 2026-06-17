@@ -1,0 +1,43 @@
+/* Add space between the sidebar and the button containers */
+.main-content {
+  margin-left: 20px; /* Adjust this value to create the space you need */
+}
+
+/* Ensure button containers are padded and spaced well */
+.button-container {
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  transition: background-color 0.3s ease;
+  margin-bottom: 20px; /* Space between each button container */
+}
+
+.button-container:hover {
+  background-color: #f3f4f6;
+}
+
+.button-container h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.button-container ul {
+  margin-top: 10px;
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.button-container li {
+  margin-bottom: 10px;
+}
+
+.button-container a {
+  text-decoration: none;
+  color: #0284c7;
+}
+
+.button-container a:hover {
+  text-decoration: underline;
+}

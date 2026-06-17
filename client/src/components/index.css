@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body */
+  body {
+    font-family: Didot, serif;
+    background: rgb(245, 237, 237);
+    background-size: cover;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    flex: 1;
+  }
+  
+  
+  
+  /* Header */
+  .header {
+    background-color: #fa6594;
+    padding: 20px 0;
+    text-align: center;
+  }
+  /* Navbar */
+  .navbar {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+    background-color: rgb(247, 212, 223);
+    padding: 10px 0;
+  }
+  
+  .navbar .nav-link {
+    color: #1B3C73; 
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+  }
+  
+  .navbar .nav-link.active {
+    text-decoration: underline;
+  }
+  
+  .navbar .nav-link:hover {
+    text-decoration: underline;
+  }
+  
+  /* Title */
+  .title h1 {
+    color: #1B3C73; 
+    font-size: 2.5em;
+    margin-bottom: 10px;
+  }
+  
+  .title h2 {
+    color: white; 
+    font-size: 1.2em;
+  }
+  
+  
+  /* Content */
+  .content {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 75px;
+  
+  }
+  
+  /* Prompt box */
+  .prompt-box {
+    background-color: rgb(247, 212, 223);
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-top: 25px;
+  }
+  
+  .prompt-box p {
+    font-size: 1.2em;
+    margin: 0;
+    font-weight: bold;
+    color: #1B3C73;
+  }
+  
+  /* Button container */
+  .button-container {
+    margin-top: 20px;
+  }
+  
+  /* Button */
+  button {
+    background-color: #FF407D;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    margin: 0 10px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    
+    margin-bottom: 25px;
+  }
+  
+  button:hover {
+    background-color: #FFCAD4;
+  }
+  
+  /* Board */
+  .board {
+    display: grid;
+    justify-content: center;
+    margin: 0 auto;
+    border: 2px solid #1B3C73;
+    background-color: #ffffff;
+  }
+  
+  .square {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .square.light {
+    background-color: #FFCAD4;
+  }
+  
+  .square.dark {
+    background-color: #40679E;
+  }
+  
+  section p a:hover {
+    text-decoration: underline;
+  }
+  /*Wrapper*/
+  .wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Footer*/
+  footer {
+    background-color: #1B3C73;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 250px;
+  }
+  
+  footer p {
+    margin: 0;
+    font-size: 0.9em;
+  }      
+    

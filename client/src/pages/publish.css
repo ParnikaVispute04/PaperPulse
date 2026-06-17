@@ -1,0 +1,97 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: Didot, serif;
+  background: rgb(247, 216, 216);
+  background-size: cover;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 60px;
+  text-align: center;
+}
+
+/* Header */
+.header {
+  background-color: #fa6594;
+  padding: 20px 0;
+  text-align: center;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+  background-color: rgb(247, 212, 223);
+  padding: 10px 0;
+}
+
+.navbar .nav-link {
+  color: #1B3C73;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.navbar .nav-link.active {
+  text-decoration: underline;
+}
+
+.navbar .nav-link:hover {
+  text-decoration: underline;
+}
+
+.content {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: left; /* Ensures all content is left-aligned */
+}
+
+section {
+  margin-bottom: 20px;
+}
+
+section h2 {
+  color: #FF407D;
+  margin-bottom: 10px;
+  font-size: 1.5em;
+}
+
+section p {
+  margin-bottom: 10px;
+  line-height: 1.8;
+}
+
+section p a {
+  color: #FF407D;
+  text-decoration: none;
+}
+
+section p a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background-color: #1B3C73;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: 20px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9em;
+}
